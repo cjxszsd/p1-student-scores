@@ -1,0 +1,4 @@
+﻿{
+    "input_file": "input/student_scores.csv",
+    "output_dir": "output"
+}
